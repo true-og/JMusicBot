@@ -1,6 +1,6 @@
 # Setup Guide
 
-This guide covers the normal non-Docker setup path and the main configuration points that matter on this fork.
+This guide covers the normal setup path and the main configuration points that matter on this fork.
 
 ## Prerequisites
 
@@ -61,7 +61,7 @@ ytvisitordata = "VISITOR_DATA_HERE"
 Build:
 
 ```bash
-mvn clean package
+./mvnw clean package
 ```
 
 Run:
@@ -116,7 +116,7 @@ The shaded JAR (`JMusicBot-*-All.jar`) bundles the native libraries for Discord 
 - Windows x64 (`x86_64`)
 - macOS
 
-Use a 64-bit ARM Java runtime on Linux ARM64. For published container images, see the [Docker guide](docker.md#image).
+Use a 64-bit ARM Java runtime on Linux ARM64.
 
 A native ARM64 JVM on Windows is not supported. libdave has a Windows ARM64 build, but Lavaplayer does not ship Windows ARM64 versions of `connector.dll` and `libmpg123-0.dll`. Adding the DAVE DLL alone would not enable playback.
 
@@ -166,7 +166,7 @@ Personal member reports are self-only unless the requester has Manage Server. Sc
 
 ## Windows Note
 
-If you run the bot directly on Windows rather than in Docker, install Java first and consider a service wrapper such as [NSSM](http://nssm.cc/) if you want it to run in the background.
+If you run the bot on Windows, install Java first and consider a service wrapper such as [NSSM](http://nssm.cc/) if you want it to run in the background.
 
 ## Related Fork Context
 
